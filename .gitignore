@@ -1,0 +1,6 @@
+# Datos grandes de ML
+ml-10m/
+ml-latest-small/
+*.csv
+*.zip
+*.gz
